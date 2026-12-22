@@ -47,7 +47,7 @@
 
     <text x="62" y="84" class="k rise d1">~/aaru-jain07 $ whoami<tspan class="blink" fill="#bb9af7"> ▍</tspan></text>
     <text x="58" y="166" class="n rise d2" fill="url(#name)">Aaradhya Jain</text>
-    <text x="62" y="206" class="s rise d3">Product · design · frontend — cinematic, working products.</text>
+    <text x="62" y="206" class="s rise d3">Product · design · full-stack · testing — cinematic, working products.</text>
     <g transform="translate(62 240)"><g class="rise d4">
       <rect width="232" height="32" rx="16" fill="#7aa2f7" fill-opacity=".12" stroke="#7aa2f7" stroke-opacity=".55"/>
       <circle class="pulse" cx="19" cy="16" r="5" fill="#9ece6a"/><text x="33" y="21" class="tag" fill="#c0caf5">DJ SANGHVI · MUMBAI</text>
