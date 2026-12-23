@@ -148,9 +148,11 @@ const aaradhya = {
     </td>
     <td width="50%" valign="top">
       <h3>⚡ STOCKSHOCK</h3>
-      <img src="https://img.shields.io/badge/VoyageHack_4.0_·_TBO-Inventory_Optimization-7aa2f7?style=flat-square&labelColor=1a1b26"/>
-      <p>Travel inventory that sees demand shocks coming: 60 simulated futures per plan, a world opportunity map re-scored daily, a 26-second cinematic ad intro, the robot assistant Volt and 17 languages.</p>
-      <img src="https://img.shields.io/badge/Three.js-1a1b26?style=flat-square&logo=threedotjs&logoColor=c0caf5"/> <img src="https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=9ece6a"/> <img src="https://img.shields.io/badge/WebAudio-1a1b26?style=flat-square&logo=audiomack&logoColor=bb9af7"/>
+      <img src="https://img.shields.io/badge/VoyageHack_4.0_·_TBO-Inventory_Optimization-7aa2f7?style=flat-square&labelColor=1a1b26"/> <img src="https://img.shields.io/badge/team-Table_For_Two-7dcfff?style=flat-square&labelColor=1a1b26"/>
+      <p><i>Pre-buy travel inventory like a risk-managed investment.</i> Forecasts hotel, flight and experience demand for any of 1,71,567 cities, tests every plan on 60 futures with a CVaR-capped optimiser, and books it to a hash-chained ledger. Replayed season: <b>+58% profit vs today's rule</b>, 78 of 92 windows won. Volt co-pilot in 17 languages, 17-step guided tour.</p>
+      <img src="https://img.shields.io/badge/HiGHS_MILP-1a1b26?style=flat-square&logo=scipy&logoColor=7aa2f7"/> <img src="https://img.shields.io/badge/FastAPI-1a1b26?style=flat-square&logo=fastapi&logoColor=9ece6a"/> <img src="https://img.shields.io/badge/Three.js-1a1b26?style=flat-square&logo=threedotjs&logoColor=c0caf5"/> <img src="https://img.shields.io/badge/59_tests-1a1b26?style=flat-square&logo=pytest&logoColor=9ece6a"/><br/>
+      <a href="https://stockshock.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-1a1b26?style=for-the-badge&logo=render&logoColor=7dcfff"/></a>
+      <a href="https://github.com/Aaru-Jain07/StockShock"><img src="https://img.shields.io/badge/CODE-1a1b26?style=for-the-badge&logo=github&logoColor=c0caf5"/></a>
     </td>
   </tr>
   <tr>
