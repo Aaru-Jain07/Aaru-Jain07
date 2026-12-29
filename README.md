@@ -37,12 +37,12 @@ const aaradhya = {
 ### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&pause=99999&color=BB9AF7&vCenter=true&width=240&height=26&lines=%23%20achievements" height="26" alt="achievements"/>
 
 <p align="center">
-  <img src="./assets/achievements.svg" alt="4th of 1300+ teams at CodeAstra with BriefReady. Finalist at the DataOps Innovation Hackathon with BLACKLIGHT AI." width="100%"/>
+  <img src="./assets/achievements.svg" alt="4th of 1,231 teams at CodeAstra India 2026 with BriefReady. Finalist at the DataOps Innovation Hackathon with BLACKLIGHT AI." width="100%"/>
 </p>
 
 | | Hackathon | Project | Team |
 |---|---|---|---|
-| 🏅 **4th of 1300+ teams** | CodeAstra, final round | [BriefReady](https://briefready-two.vercel.app) | Table For Two |
+| 🏅 **4th of 1,231 teams**, National Finalist ([certificate](https://wecodecoders.in/verify/CAS-MF5BPJ)) | CodeAstra India 2026 | [BriefReady](https://briefready-two.vercel.app) | Table For Two |
 | 🎖️ **Finalist** | DataOps Innovation Hackathon | [BLACKLIGHT AI](https://blacklight-aifinal.vercel.app) | with [@aadityambk-del](https://github.com/aadityambk-del) |
 
 ### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&pause=99999&color=BB9AF7&vCenter=true&width=260&height=26&lines=%23%20system_design" height="26" alt="system design"/>
@@ -153,7 +153,7 @@ const aaradhya = {
   <tr>
     <td width="50%" valign="top">
       <h3>📋 BriefReady</h3>
-      <img src="https://img.shields.io/badge/CodeAstra-4th_of_1300%2B_teams-e0af68?style=flat-square&labelColor=1a1b26" alt="CodeAstra: 4th of 1300+ teams"/> <img src="https://img.shields.io/badge/team-Table_For_Two-7dcfff?style=flat-square&labelColor=1a1b26" alt="Team Table For Two"/>
+      <img src="https://img.shields.io/badge/CodeAstra-4th_of_1%2C231_teams-e0af68?style=flat-square&labelColor=1a1b26" alt="CodeAstra: 4th of 1,231 teams"/> <img src="https://img.shields.io/badge/team-Table_For_Two-7dcfff?style=flat-square&labelColor=1a1b26" alt="Team Table For Two"/>
       <p><i>Turn project chaos into crystal-clear specs.</i> Reviews a project brief, finds the gaps, tracks client replies version by version, and turns it into a spec a team can build from.</p>
       <a href="https://briefready-two.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-1a1b26?style=for-the-badge&logo=vercel&logoColor=7dcfff"/></a>
     </td>
