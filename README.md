@@ -142,7 +142,7 @@ const aaradhya = {
   <tr>
     <td width="50%" valign="top">
       <h3>📋 BriefReady</h3>
-      <img src="https://img.shields.io/badge/CodeAstra-Top_50_of_1300%2B-e0af68?style=flat-square&labelColor=1a1b26"/>
+      <img src="https://img.shields.io/badge/CodeAstra-4th_of_1300%2B_teams-e0af68?style=flat-square&labelColor=1a1b26" alt="CodeAstra: 4th of 1300+ teams"/> <img src="https://img.shields.io/badge/team-Table_For_Two-7dcfff?style=flat-square&labelColor=1a1b26" alt="Team Table For Two"/>
       <p><i>Turn project chaos into crystal-clear specs.</i> Reviews a project brief, finds the gaps, tracks client replies version by version, and turns it into a spec a team can build from.</p>
       <a href="https://briefready-two.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-1a1b26?style=for-the-badge&logo=vercel&logoColor=7dcfff"/></a>
     </td>
