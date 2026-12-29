@@ -34,6 +34,17 @@ const aaradhya = {
 };
 ```
 
+### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&pause=99999&color=BB9AF7&vCenter=true&width=240&height=26&lines=%23%20achievements" height="26" alt="achievements"/>
+
+<p align="center">
+  <img src="./assets/achievements.svg" alt="4th of 1300+ teams at CodeAstra with BriefReady. Finalist at the DataOps Innovation Hackathon with BLACKLIGHT AI." width="100%"/>
+</p>
+
+| | Hackathon | Project | Team |
+|---|---|---|---|
+| 🏅 **4th of 1300+ teams** | CodeAstra, final round | [BriefReady](https://briefready-two.vercel.app) | Table For Two |
+| 🎖️ **Finalist** | DataOps Innovation Hackathon | [BLACKLIGHT AI](https://blacklight-aifinal.vercel.app) | with [@aadityambk-del](https://github.com/aadityambk-del) |
+
 ### <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=1&pause=99999&color=BB9AF7&vCenter=true&width=260&height=26&lines=%23%20system_design" height="26" alt="system design"/>
 
 <p align="center">
