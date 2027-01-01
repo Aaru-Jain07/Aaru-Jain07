@@ -134,6 +134,16 @@ const aaradhya = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🧾 Niptara</h3>
+      <img src="https://img.shields.io/badge/FirstCheq_·_Build_with_AI-MSME_delayed_payments-e0af68?style=flat-square&labelColor=1a1b26"/> <img src="https://img.shields.io/badge/team-Mariners-7dcfff?style=flat-square&labelColor=1a1b26"/>
+      <p><i>Get paid what the law says you're owed.</i> Helps India's micro and small businesses recover late payments under the MSMED Act: the legal clock and Section 16 compound interest on every invoice, reminders in 13 languages, a reply link the buyer answers from their phone, settlement offers worked out by the Act, and the MSME ODR case file. Buyers get 43B(h), MSME-1 and a pay-first plan; CAs get every client in one list. A 3D town scroll story on the landing, and a separate guided tour for each seat.</p>
+      <img src="https://img.shields.io/badge/Python_stdlib-1a1b26?style=flat-square&logo=python&logoColor=7aa2f7"/> <img src="https://img.shields.io/badge/Gemini_·_Groq-1a1b26?style=flat-square&logo=googlegemini&logoColor=bb9af7"/> <img src="https://img.shields.io/badge/Canvas_3D-1a1b26?style=flat-square&logo=html5&logoColor=e0af68"/> <img src="https://img.shields.io/badge/30_tests-1a1b26?style=flat-square&logo=pytest&logoColor=9ece6a"/><br/>
+      <a href="https://niptara-virid.vercel.app"><img src="https://img.shields.io/badge/LIVE_DEMO-1a1b26?style=for-the-badge&logo=vercel&logoColor=7dcfff"/></a>
+      <a href="https://github.com/Aaru-Jain07/Niptara"><img src="https://img.shields.io/badge/CODE-1a1b26?style=for-the-badge&logo=github&logoColor=c0caf5"/></a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🌱 CompostIQ</h3>
       <img src="https://img.shields.io/badge/Quasar_5.0-PS02_Waste_Management-9ece6a?style=flat-square&labelColor=1a1b26"/> <img src="https://img.shields.io/badge/team-Mariners-7dcfff?style=flat-square&labelColor=1a1b26"/>
